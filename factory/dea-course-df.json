@@ -1,0 +1,9 @@
+{
+	"name": "dea-course-df",
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "a85b6d28-7e65-40c8-bbfb-67b9671674df",
+		"tenantId": "d02f9948-0793-4029-83fa-133cc6d6fa17"
+	}
+}
